@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+apps/frontend/dist/
+apps/backend/uploads/
+apps/backend/data/*.json
+*.log

@@ -1,0 +1,15 @@
+export const STATUS = {
+  REPORTED: "Reported",
+  ASSIGNED: "Assigned",
+  IN_PROGRESS: "In Progress",
+  RESOLVED: "Resolved",
+};
+
+export const STATUS_VALUES = Object.values(STATUS);
+
+export const VALID_TRANSITIONS = {
+  [STATUS.REPORTED]: [STATUS.ASSIGNED],
+  [STATUS.ASSIGNED]: [STATUS.IN_PROGRESS, STATUS.RESOLVED],
+  [STATUS.IN_PROGRESS]: [STATUS.RESOLVED],
+  [STATUS.RESOLVED]: [],
+};

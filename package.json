@@ -1,0 +1,21 @@
+{
+  "name": "municipal-grievance-system",
+  "version": "1.0.0",
+  "description": "Municipal Grievance Redressal and Civic Issue Tracking System",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently -n BACKEND,FRONTEND -c cyan,green \"npm run dev --prefix apps/backend\" \"npm run dev --prefix apps/frontend\"",
+    "dev:backend": "npm run dev --prefix apps/backend",
+    "dev:frontend": "npm run dev --prefix apps/frontend",
+    "build": "npm run build --prefix apps/frontend",
+    "seed": "npm run seed --prefix apps/backend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
